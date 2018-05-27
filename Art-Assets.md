@@ -2,6 +2,16 @@ I don't really have sizes in mind for most of the art. I have no idea what the s
 
 I would recommend that you do a sketch or mock-up of stuff in the sub, like super quick versions of the things below in various rooms on the sub to see how they look and if you can get something that looks understandable and leaves the characters room to actually move around and play the game without being super cramped, or using up a ton of space on empty walls between rooms. If we do need big walls to separate rooms, we probably don't want them to be much taller than the goblins, just enough to have a doorway they can walk through. We haven't figured out exactly what all rooms will be on the sub or how big they'll be or anything, hopefully you can find something that seems to work as far as size and spacing goes.
 
+Current thoughts for list of rooms to try to include in your thoughts for a mock-up:
+* Helm with periscope, and maybe have two pumps for steering (one for each direction). Alternately, we could put steering pumps for each direction in separate rooms for added fun.
+* Engine room
+* Fuel storage room
+* Fuel refinement room/machine? Maybe this is in the fuel storage or engine room for simplicity at first?
+* Respawn room
+* Pumping/draining room with machine/tank for pumping out water from flooded rooms
+* Cargo/treasure room
+* Maybe see if we can fit another room or two into the sub on top of the above, even if they're empty, just so we can get a feel for what our actual max capacity is.
+
 Here are the actual art assets that I'm thinking we'll need for the current features we have planned:
 
 - [ ] Goblin "whack" image. Single frame should be fine, imagine the goblin smacking something with its wrench, maybe an action line showing the motion. We'll just switch to that frame briefly when the player hits the interact button.
@@ -35,3 +45,5 @@ Here are the actual art assets that I'm thinking we'll need for the current feat
 - [ ] A generic explosion image we can use for when mines explode, maybe a short animation if you have time or the inclination.
 
 - [ ] A small image of the sub to use on the mini-map. Basically just a small top-down view of the sub from the outside.
+
+- [ ] Cargo/treasure to go in cargo/treasure room. Right now this is probably just visual dressing with no functionality.
