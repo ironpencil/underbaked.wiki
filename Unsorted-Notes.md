@@ -1,1 +1,2 @@
 * Magic is weird - respawn crystal can sometimes spawn an evil shadow goblin/demon thing that can cause havoc?
+* Cargo - cargo can be of different types that can have different effects/vulnerabilities. Maybe it's explosive, or easily damageable by water, or alive.
