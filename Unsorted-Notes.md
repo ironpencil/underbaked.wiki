@@ -1,1 +1,1 @@
-Magic is weird - respawn crystal can sometimes spawn an evil shadow goblin/demon thing that can cause havoc?
+* Magic is weird - respawn crystal can sometimes spawn an evil shadow goblin/demon thing that can cause havoc?
