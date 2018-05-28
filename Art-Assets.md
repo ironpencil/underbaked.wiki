@@ -15,8 +15,8 @@ Current thoughts for list of rooms to try to include in your thoughts for a mock
 Here are the actual art assets that I'm thinking we'll need for the current features we have planned:
 
 - Goblin "whack" image. Single frame should be fine, imagine the goblin smacking something with its wrench, maybe an action line showing the motion. We'll just switch to that frame briefly when the player hits the interact button.
-* [ ] Draft/sizing approved
-* [ ] Final design completed
+* [x] Draft/sizing approved
+* [x] Final design completed
 
 - Dead goblin image. Cartoony unconscious-looking thing that will fade out soon after death.
 * [x] Draft/sizing approved
