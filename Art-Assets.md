@@ -19,8 +19,8 @@ Here are the actual art assets that I'm thinking we'll need for the current feat
 * [ ] Final design completed
 
 - Dead goblin image. Cartoony unconscious-looking thing that will fade out soon after death.
-* [ ] Draft/sizing approved
-* [ ] Final design completed
+* [x] Draft/sizing approved
+* [x] Final design completed
 
 - Some kind of pump that goblins can interact with, imagine like a bicycle pump style thing that goblins can use for a duration to accomplish some effect. Our current thoughts are to use one of these on either side of the ship to steer it - goblin has to pump to push the ship in a different direction.
 * [ ] Draft/sizing approved
